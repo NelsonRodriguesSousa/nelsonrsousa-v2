@@ -16,6 +16,7 @@ import { WeddingsComponent } from './pages/projects/weddings/weddings.component'
 import { LaplandComponent } from './pages/projects/lapland/lapland.component';
 import { AlaPlanaltoComponent } from './pages/projects/ala-planalto/ala-planalto.component';
 import { GaleriaComponent } from './pages/galeria/galeria.component';
+import { ProjetoserraComponent } from './pages/projects/projetoserra/projetoserra.component';
 
 @NgModule({
   declarations: [
@@ -32,7 +33,8 @@ import { GaleriaComponent } from './pages/galeria/galeria.component';
     WeddingsComponent,
     LaplandComponent,
     AlaPlanaltoComponent,
-    GaleriaComponent
+    GaleriaComponent,
+    ProjetoserraComponent
   ],
   imports: [
     BrowserModule,

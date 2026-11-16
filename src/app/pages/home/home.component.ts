@@ -19,35 +19,30 @@ export class HomeComponent {
       img: "/assets/img/projects/soajo-outdoor-fest/thumb.jpg",
     },
     {
-      name: "Heading Soutwhest",
-      link: "heading-southwest",
-     img: "/assets/img/projects/hsw/thumb.jpg",
+      name: "Projeto Serra",
+      link: "projetoserra",
+      img: "/assets/img/projects/projeto-serra/thumb.jpg",
     },
-
-     {
+    {
       name: "Lapland",
       link: "lapland",
       img: "/assets/img/projects/lapland/thumb.jpg",
     },
-
-      {
-      name: "Refúgio do Carrascal",
-      link: "refugio-carrascal",
-      img: "/assets/img/projects/carrascal/thumb.jpg",
+    {
+      name: "Heading Soutwhest",
+      link: "heading-southwest",
+      img: "/assets/img/projects/hsw/thumb.jpg",
     },
-
-       {
+    {
       name: "Café central",
       link: "cafe-central",
       img: "/assets/img/projects/cafe-central/thumb.jpg",
     },
-
-     {
-      name: "Autalantis",
-      link: "autalantis",
-      img: "/assets/img/projects/autalantis/thumb.jpg",
-     },
-
+    {
+      name: "Refúgio do Carrascal",
+      link: "refugio-carrascal",
+      img: "/assets/img/projects/carrascal/thumb.jpg",
+    },
     {
       name: "Weddings",
       link: "weddings",
