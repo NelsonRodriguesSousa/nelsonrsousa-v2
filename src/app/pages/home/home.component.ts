@@ -9,14 +9,19 @@ export class HomeComponent {
 
   projects: any[] = [
     {
+      name: "Soajo Outdoor Fest",
+      link: "soajo-outdoor-fest-2026",
+      img: "/assets/img/projects/soajo-outdoor-fest/thumb.jpg",
+    },
+    {
+      name: "Lavrada e Semeada do Trigo e do Centeio",
+      link: "lavrada-semeada-trigo-centeio",
+      img: "/assets/img/projects/lavrada/thumb.jpg",
+    },
+    {
       name: "Gravel Birds",
       link: "gravel-birds",
       img: "/assets/img/projects/gravel-birds/thumb.jpg",
-    },
-    {
-      name: "Soajo Outdoor Fest",
-      link: "soajo-outdoor-fest",
-      img: "/assets/img/projects/soajo-outdoor-fest/thumb.jpg",
     },
     {
       name: "Projeto Serra",
@@ -29,10 +34,26 @@ export class HomeComponent {
       img: "/assets/img/projects/lapland/thumb.jpg",
     },
     {
+      name: "Projeto Serra",
+      link: "projetoserra-collection-2026",
+      img: "/assets/img/projects/projeto-serra-2/thumb.jpg",
+    },
+    {
+      name: "Soajo Outdoor Fest - Autumn Edition",
+      link: "soajo-outdoor-fest-autumn-2026",
+      img: "/assets/img/projects/sof-autumn-2026/thumb.jpg",
+    },
+     {
+      name: "Ala Planalto",
+      link: "ala-planalto",
+      img: "/assets/img/projects/ala-planalto/thumb.jpg",
+    },
+    {
       name: "Heading Soutwhest",
       link: "heading-southwest",
       img: "/assets/img/projects/hsw/thumb.jpg",
     },
+
     {
       name: "Café central",
       link: "cafe-central",

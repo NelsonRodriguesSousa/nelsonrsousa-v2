@@ -17,6 +17,9 @@ import { LaplandComponent } from './pages/projects/lapland/lapland.component';
 import { AlaPlanaltoComponent } from './pages/projects/ala-planalto/ala-planalto.component';
 import { GaleriaComponent } from './pages/galeria/galeria.component';
 import { ProjetoserraComponent } from './pages/projects/projetoserra/projetoserra.component';
+import { ProjetoSerraCollection2026Component } from './pages/projects/projeto-serra-collection-2026/projeto-serra-collection-2026.component';
+import { LavradaComponent } from './pages/projects/lavrada/lavrada.component';
+import { SofAutumn2026Component } from './pages/projects/sof-autumn-2026/sof-autumn-2026.component';
 
 @NgModule({
   declarations: [
@@ -34,7 +37,10 @@ import { ProjetoserraComponent } from './pages/projects/projetoserra/projetoserr
     LaplandComponent,
     AlaPlanaltoComponent,
     GaleriaComponent,
-    ProjetoserraComponent
+    ProjetoserraComponent,
+    ProjetoSerraCollection2026Component,
+    LavradaComponent,
+    SofAutumn2026Component
   ],
   imports: [
     BrowserModule,

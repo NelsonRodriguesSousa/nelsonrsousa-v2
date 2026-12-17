@@ -51,3 +51,7 @@ body {
 .ratio-5x4 {
   aspect-ratio: 5 / 4;
 }
+
+.mt-200 {
+  margin-top: 200px;
+}

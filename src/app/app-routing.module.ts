@@ -11,14 +11,17 @@ import { CafeCentralComponent } from './pages/projects/cafe-central/cafe-central
 import { WeddingsComponent } from './pages/projects/weddings/weddings.component';
 import { LaplandComponent } from './pages/projects/lapland/lapland.component';
 import { AlaPlanaltoComponent } from './pages/projects/ala-planalto/ala-planalto.component';
-import { GaleriaComponent } from './pages/galeria/galeria.component';
 import { ProjetoserraComponent } from './pages/projects/projetoserra/projetoserra.component';
+import { ProjetoSerraCollection2026Component } from './pages/projects/projeto-serra-collection-2026/projeto-serra-collection-2026.component';
+import { LavradaComponent } from './pages/projects/lavrada/lavrada.component';
+import { SofAutumn2026Component } from './pages/projects/sof-autumn-2026/sof-autumn-2026.component';
 
 const routes: Routes = [
   { path: '', component: HomeComponent },
   { path: 'gravel-birds', component: GravelBirdsComponent },
   { path: 'ala-planalto', component: AlaPlanaltoComponent },
-  { path: 'soajo-outdoor-fest', component: SoajoOutdoorFestComponent },
+  { path: 'soajo-outdoor-fest-2026', component: SoajoOutdoorFestComponent },
+  { path: 'soajo-outdoor-fest-autumn-2026', component: SofAutumn2026Component },
   { path: 'lapland', component: LaplandComponent },
   { path: 'heading-southwest', component: HswComponent },
   { path: 'cafe-central', component: CafeCentralComponent },
@@ -27,6 +30,8 @@ const routes: Routes = [
   { path: 'autalantis', component: AutalantisComponent },
   { path: 'about', component: AboutComponent },
   { path: 'projetoserra', component: ProjetoserraComponent },
+  { path: 'projetoserra-collection-2026', component: ProjetoSerraCollection2026Component },
+  { path: 'lavrada-semeada-trigo-centeio', component: LavradaComponent },
   { path:'',redirectTo:'/', pathMatch: 'full' }
 ]
 @NgModule({
