@@ -61,8 +61,8 @@ export class HomeComponent {
     },
     {
       name: "Refúgio do Carrascal",
-      link: "refugio-carrascal",
-      img: "/assets/img/projects/carrascal/thumb.jpg",
+      link: "accommodation",
+      img: "/assets/img/projects/accomodation/house4.jpg",
     },
     {
       name: "Weddings",

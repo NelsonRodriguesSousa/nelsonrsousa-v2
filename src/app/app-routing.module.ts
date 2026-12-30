@@ -26,7 +26,7 @@ const routes: Routes = [
   { path: 'heading-southwest', component: HswComponent },
   { path: 'cafe-central', component: CafeCentralComponent },
   { path: 'weddings', component: WeddingsComponent },
-  { path: 'refugio-carrascal', component: CarrascalComponent },
+  { path: 'accommodation', component: CarrascalComponent },
   { path: 'autalantis', component: AutalantisComponent },
   { path: 'about', component: AboutComponent },
   { path: 'projetoserra', component: ProjetoserraComponent },

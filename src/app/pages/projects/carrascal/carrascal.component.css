@@ -1,8 +1,43 @@
-img {
-     width: 100%;
-     object-fit: cover;
-     margin-bottom: 20px;
-     height: 500px;
-     padding: 2px !important;
-     margin: 0 !important;
- }
+.masonry-grid {
+  columns: 3;
+  column-gap: 5px;
+  padding: 5px;
+}
+
+.masonry-item {
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 1px;
+  break-inside: avoid;
+  overflow: hidden;
+}
+
+.masonry-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.masonry-item:hover img {
+  transform: scale(1.03);
+}
+
+@media (max-width: 1000px) {
+  .masonry-grid {
+    columns: 3;
+  }
+}
+
+@media (max-width: 650px) {
+  .masonry-grid {
+    columns: 2;
+  }
+}
+
+@media (max-width: 400px) {
+  .masonry-grid {
+    columns: 1;
+  }
+}
